@@ -2,3 +2,6 @@ bin/
 dist/
 *.exe
 .idea/
+.env
+.env.*
+!.env.example
